@@ -1,0 +1,8 @@
+import os
+
+BOT_TOKEN = os.getenv('BOT_TOKEN')
+MAX_CODE_LENGTH = 1000
+MAX_OUTPUT_LENGTH = 2000
+MAX_EXECUTION_TIME = 5
+WEBHOOK_URL = os.getenv('WEBHOOK_URL', '')
+PORT = int(os.getenv('PORT', 10000))
